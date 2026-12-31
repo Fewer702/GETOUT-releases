@@ -44,5 +44,10 @@
 			"size": 23825544,
 			"sha256": "d45db639ad6cb0145513426040e5cf791bec1ee41cdbc2edb59e6406d5ae5783"
 		}
-	]
+	],
+	"launcher": {
+		"name": "GETOUT.exe",
+		"size": 7757312,
+		"sha256": "44147fc3f2e0824fa07d48b938d3c0dc48124be3d898f8199ad8caa25f7af9bc"
+	}
 }
