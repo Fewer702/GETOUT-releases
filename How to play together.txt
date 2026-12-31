@@ -1,0 +1,12 @@
+GETOUT co-op
+
+1. Everyone needs Steam open and signed in, each on their own account.
+2. Everyone starts GETOUT.exe. Steam will show you as playing Spacewar.
+3. The first time: copy the key your host sent you, then press K in the lobby.
+   Without the key you can still play alone.
+
+Host:    press I to open your game, then I again to invite Steam friends.
+Friends: accept the invite, or press J to look for games and 6 to 9 to join one.
+         Start the game before you accept.
+
+In the lobby: 1 to 5 picks your role, R says you are ready.

@@ -1,0 +1,21 @@
+{
+	"version": "1.3.1",
+	"sha256": "b490924571dcdf5bcce7dc3f7f4491da8d298695ea7bf044faf94d21047b1e60",
+	"size": 23473152,
+	"notes": [
+		"Updates now come from github.com/Fewer702/GETOUT-releases",
+		"The creature is blind and hunts by sound: crouch, stand still, and watch the noise meter",
+		"It gets faster, hears better and hunts harder every night",
+		"Lures: alarm clocks to carry, TVs and vending machines to set off",
+		"Hide in cabinets and under desks, counters and tables",
+		"18 new items, one equip slot, stacking, and free drag and drop in the backpack",
+		"17 playable arcade games on 153 machines, including the ones named on the old screens",
+		"Fixed: 'Give up this run' did nothing in GETOUT.exe",
+		"Fixed: the corner stairs were invisible from the ground floor",
+		"The creature now patrols the back corridors",
+		"A pocket compass to find, and a compass on the atrium floor",
+		"Everything you carry out becomes money. Money and upgrades are kept in a file too",
+		"Options: toggle crouch, toggle or auto sprint, and every key can be changed",
+		"GETOUT.exe looks for new versions on GitHub and updates itself"
+	]
+}
