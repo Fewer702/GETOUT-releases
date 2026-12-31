@@ -1,0 +1,48 @@
+{
+	"version": "1.0.0",
+	"commit": "ccfc240cf635edcb9666859c02cc066d3f13e891",
+	"size": 684428424,
+	"sha256": "38a670751d340b76e660e6c5cc792151216ad970277ca13489cfce1eb0a4ec13",
+	"parts": [
+		{
+			"name": "game.01",
+			"size": 94371840,
+			"sha256": "eda1fa612620ccc5269a7f71b5a0535e5c4790b5929c6ba4ccd2ee324eed3029"
+		},
+		{
+			"name": "game.02",
+			"size": 94371840,
+			"sha256": "7497a572cdc4f3b3cc3c8d66a2299bae23644a72caab084595ea4381e5653368"
+		},
+		{
+			"name": "game.03",
+			"size": 94371840,
+			"sha256": "ad0dbf50a5a3c63d5c201c99dc0221c7f70fc2f03dbb3f00a66f4a5f57114f9e"
+		},
+		{
+			"name": "game.04",
+			"size": 94371840,
+			"sha256": "aa92c40cb76f6819e26501baa9b8640fab807db9e563dd3d615477a5c44df78a"
+		},
+		{
+			"name": "game.05",
+			"size": 94371840,
+			"sha256": "e26b47c152eb4d12ad24c5d3a917624ec38d395f91ba164cd4d8a1c05990e5fb"
+		},
+		{
+			"name": "game.06",
+			"size": 94371840,
+			"sha256": "8dbfc71c7ba1f1066561595ae8b9666f864474a635b07d524773540ae463bd66"
+		},
+		{
+			"name": "game.07",
+			"size": 94371840,
+			"sha256": "f4d8bdae0dfa6ac42d51e11b545f31ecdcfad10afc1fc5982ad1f450413519c4"
+		},
+		{
+			"name": "game.08",
+			"size": 23825544,
+			"sha256": "d45db639ad6cb0145513426040e5cf791bec1ee41cdbc2edb59e6406d5ae5783"
+		}
+	]
+}
