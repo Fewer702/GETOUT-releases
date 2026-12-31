@@ -1,2 +1,1 @@
-*.exe binary
-*.txt text eol=crlf
+* text=auto
