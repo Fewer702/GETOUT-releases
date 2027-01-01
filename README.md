@@ -5,7 +5,7 @@ A survival horror roguelike in a dead mall, for 1 to 4 players over Steam. For W
 ## [Download GETOUT.exe](https://github.com/Fewer702/GETOUT-releases/raw/main/GETOUT.exe)
 
 1. Open Steam and sign in.
-2. Start `GETOUT.exe`. The first time it downloads the game (about 650 MB, and it needs 2 GB of free space). After that it starts right away, and it updates itself.
+2. Start `GETOUT.exe`. The first time it downloads the game (about 700 MB, and it needs 2 GB of free space). After that it starts right away, and it updates itself.
 3. To play with friends, copy the key your host gave you and press **K** in the lobby. You only do this once.
 4. The host presses **I** to open the game, then **I** again to invite friends. Friends accept, or press **J** and pick the game with **6** to **9**.
 

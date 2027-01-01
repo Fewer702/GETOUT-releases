@@ -1,48 +1,48 @@
 {
-	"version": "1.0.0",
-	"commit": "ccfc240cf635edcb9666859c02cc066d3f13e891",
-	"size": 684428424,
-	"sha256": "38a670751d340b76e660e6c5cc792151216ad970277ca13489cfce1eb0a4ec13",
+	"version": "1.1.0",
+	"commit": "70a5035b4040b0e53b0ab5f3f36baa2399bb5654",
+	"size": 735957718,
+	"sha256": "a6510334b1d581ab949e964ad3b82dca1590c90256f25939ad20843a96b79dc2",
 	"parts": [
 		{
 			"name": "game.01",
 			"size": 94371840,
-			"sha256": "eda1fa612620ccc5269a7f71b5a0535e5c4790b5929c6ba4ccd2ee324eed3029"
+			"sha256": "1c65b42e764ddfb063cd04f772b01320a3e84a6ad87500a3cab19bfb84f7dd5e"
 		},
 		{
 			"name": "game.02",
 			"size": 94371840,
-			"sha256": "7497a572cdc4f3b3cc3c8d66a2299bae23644a72caab084595ea4381e5653368"
+			"sha256": "64fa272cbc1e3ea8609522b571e87a9b9a773feb69992fc381eee74f8d072939"
 		},
 		{
 			"name": "game.03",
 			"size": 94371840,
-			"sha256": "ad0dbf50a5a3c63d5c201c99dc0221c7f70fc2f03dbb3f00a66f4a5f57114f9e"
+			"sha256": "3f28a003f74d7f8b22864b7bc1a303d9e3141139da0b46bccce443c8353c74d3"
 		},
 		{
 			"name": "game.04",
 			"size": 94371840,
-			"sha256": "aa92c40cb76f6819e26501baa9b8640fab807db9e563dd3d615477a5c44df78a"
+			"sha256": "7d1bcddf409b403a3e67df340b9a8ac0df15eba78c756ac3a10e27f126fdc204"
 		},
 		{
 			"name": "game.05",
 			"size": 94371840,
-			"sha256": "e26b47c152eb4d12ad24c5d3a917624ec38d395f91ba164cd4d8a1c05990e5fb"
+			"sha256": "9bdbe605934b141a77b70ca7630143e758dfec3bfe69065243900dcab2c857fa"
 		},
 		{
 			"name": "game.06",
 			"size": 94371840,
-			"sha256": "8dbfc71c7ba1f1066561595ae8b9666f864474a635b07d524773540ae463bd66"
+			"sha256": "f12c1402a43b43ec727dbc0038de2d32ad2d88c52de3638cfdb822b37bbc7a97"
 		},
 		{
 			"name": "game.07",
 			"size": 94371840,
-			"sha256": "f4d8bdae0dfa6ac42d51e11b545f31ecdcfad10afc1fc5982ad1f450413519c4"
+			"sha256": "1a1d018280e140158f39be76aa5e16bba436f2f3ba08886ac629c6414d3eef4f"
 		},
 		{
 			"name": "game.08",
-			"size": 23825544,
-			"sha256": "d45db639ad6cb0145513426040e5cf791bec1ee41cdbc2edb59e6406d5ae5783"
+			"size": 75354838,
+			"sha256": "26116f3f4957859cbdc1bc283ee1c32c6734af0f341ec26fecf8982e463142fd"
 		}
 	],
 	"launcher": {
